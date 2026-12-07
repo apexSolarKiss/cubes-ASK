@@ -23,7 +23,7 @@ then open `http://localhost:8765/`. Opened from disk instead, the page says at t
 | `index.html` | the page: markup, copy, link-preview metadata, and a notice if a file it needs fails to load | cubes-ASK |
 | `app/cubes-engine.js` | the work, the color sampler and the drawing. No DOM | cubes-ASK |
 | `app/cubes-app.js` | controls, loop, pointer, undo and settings, and reading the palette data | cubes-ASK |
-| `app/cubes.css` | the page's own small addition: the phone full-window row | cubes-ASK |
+| `app/cubes.css` | local layout for the phone full-window row and wrapping palette choices | cubes-ASK |
 | `checks/engine-check.cjs` | checks the engine against the palette data: order, refusals, seeds, opacity, the cap and undo | cubes-ASK |
 | `art-palettes.json` | the four artwork palettes: their colors and order | design-system-ASK, vendored |
 | `instrument.js`, `instrument.css` | frame fitting, full window, fullscreen, PNG saves and the shared control styles. Knows nothing about cubes | design-system-ASK, vendored |
