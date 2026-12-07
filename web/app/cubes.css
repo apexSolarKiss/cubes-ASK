@@ -1,4 +1,7 @@
 /* cubes.css // the cubes page's own additions. Loads after instrument.css. */
+/* Let a long palette name with its check slot wrap the option onto a new row. */
+#palette .inst-seg > label { min-inline-size: min-content; }
+
 /* A phone in full window has room for one short row: play, save, controls, exit.
    The save button's accessible name stays "save PNG" (aria-label). */
 .cubes-short { display: none; }
