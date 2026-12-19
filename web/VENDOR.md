@@ -1,6 +1,6 @@
 # VENDOR // design-system-ASK files in `web/`
 
-Donor: [`apexSolarKiss/design-system-ASK`](https://github.com/apexSolarKiss/design-system-ASK) at commit `88bf7400ded573eeb499a775b9a4bf03d49b9339`.
+Donor: [`apexSolarKiss/design-system-ASK`](https://github.com/apexSolarKiss/design-system-ASK) at commit `633c187df3715e1d226a400175817da6728a50c7`.
 
 Every file below is a byte-identical copy of the donor's file at that commit. None is edited here. The cubes page's own additions live in `app/cubes.css`, which loads after them.
 
@@ -20,7 +20,7 @@ Every file below is a byte-identical copy of the donor's file at that commit. No
 | `instrument.js` | `patterns/instrument/instrument.js` | 27,672 | `84b951c3150dbedc35c11db5d37c573e8ce387ba7a90ab56af97caab29471f19` | `77f08d20c03bbe153d96f583d0ca1576f3d5f1ba` |
 | `art-palettes.json` | `art-palettes.json` | 1,625 | `c948ecfa9cd14e2495938890c94d4a18440ff9c53c40ea3374c7d6b00fe077b9` | `606a7544607eedfd0778420dcaec050c96584c3f` |
 | `licenses/design-system-ASK/LICENSE` | `LICENSE` | 10,835 | `8188fe74beac4005f834721ae459e84909cd42c55554549ad750f50fcfc20801` | `0c382f604647738e78449026c3dd3d5c26702a6f` |
-| `licenses/design-system-ASK/NOTICE` | `NOTICE` | 3,092 | `1affa2ca45f19297087762cb3dc53ce51a58747bb9f63c89494b1ab3459ba1ce` | `3cf750e27fe95ec9c4786c6139c487932d4163d0` |
+| `licenses/design-system-ASK/NOTICE` | `NOTICE` | 3,257 | `5eb2565892170d71b79cbe36d035433b32153314961a161f39dc15abfb468253` | `1c8f45612f027aa06a5dc601f23cd19fdefbc28a` |
 | `favicon.svg` | `favicon.svg` | 1,585 | `1033f1c23123d78b8650de49ea413c85e1937014c866812229552c89d645cc6b` | `b753ce2377098b3e670935393b5ebf5b69de2114` |
 | `favicon-32.png` | `favicon-32.png` | 1,451 | `9f08639c0523fae1aa7a782567b66d3ca5a9ac0929150a72deca9455f397d390` | `3b133ce50f7c1e3cad67fea5ca481c8705d40a42` |
 | `favicon.ico` | `favicon.ico` | 1,473 | `6e34ba4e8ce3519aac8e244ac456c4523dd238237f8ac6104708e0b8e1ca6c1d` | `23e97f6efc77845b72d944a7daf6d1e4d47cf42a` |
